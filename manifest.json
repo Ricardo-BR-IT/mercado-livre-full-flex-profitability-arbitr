@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-livre-full-flex-profitability-arbitr",
+  "name": "Mercado Livre Full-Flex Profitability Arbitrage Engine",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Logistics & Margin Optimization",
+  "pitch_summary": "Automates real-time net-margin calculation by reconciling Mercado Envios Full/Flex shipping subsidies against dynamic commission tiers and tax-regime specific deductions. Prevents 'hidden loss' by flagging listings where shipping costs and fixed-fee tiers erode profitability below a defined floor.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_net_margin_per_listing",
+    "sync_shipping_subsidy_reconciliation",
+    "trigger_repricing_floor_adjustment"
+  ],
+  "sample_payload": {
+    "listing_id": "MLB123456789",
+    "sale_price": 159.9,
+    "tax_regime": "simples_nacional",
+    "shipping_mode": "me2_full",
+    "is_premium_listing": true,
+    "fixed_cost_tier_adjustment": 6.0,
+    "target_margin_percentage": 0.15
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/00wdRb9kd1dM3tW6g39MZ2k"
+}
